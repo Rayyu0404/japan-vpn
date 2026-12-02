@@ -11,7 +11,7 @@
 
 ## 下載與使用
 
-1. 到 [Releases](../../releases) 下載 `Japan VPN.exe`
+1. 到 [Releases](../../releases) 下載 `Japan-VPN.exe`
 2. 雙擊執行。第一次可能出現「Windows 已保護您的電腦」（程式沒有付費數位簽章），按「其他資訊 → 仍要執行」
 3. 選一條線路後按「連線」，或直接雙擊線路
 
