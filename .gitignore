@@ -1,0 +1,3 @@
+# 編譯產物（請從 Releases 下載）
+*.exe
+src/app.ps1
